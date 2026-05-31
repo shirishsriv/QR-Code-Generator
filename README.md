@@ -2,6 +2,10 @@
 
 A simple and elegant web application that generates QR codes from text or URLs using Streamlit.
 
+## Live Demo
+
+🚀 **Try it now:** [https://code-generator-bzl.streamlit.app/](https://code-generator-bzl.streamlit.app/)
+
 ## Description
 
 This application allows users to:
@@ -51,12 +55,24 @@ Then:
 3. Preview your QR code
 4. Click "Download QR" button to save the QR code as `qrcode.png`
 
+## Deployment
+
+This application is hosted on **Streamlit Cloud**. Visit the live demo link above to use it without any local setup.
+
+### Deploy Your Own
+
+1. Push your code to GitHub
+2. Go to [Streamlit Cloud](https://streamlit.io/cloud)
+3. Connect your GitHub repository
+4. Select this project and deploy
+
 ## Technical Details
 
 - **Framework**: Streamlit - for creating the web interface
 - **QR Code Library**: qrcode - for generating QR codes
 - **Image Format**: PNG - for QR code output
 - **Encoding**: Supports any text or URL
+- **Hosting**: Streamlit Cloud
 
 ## Example
 
